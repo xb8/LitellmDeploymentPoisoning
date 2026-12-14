@@ -1,4 +1,4 @@
-# LiteLLM 0-Day: Persistent Deployment Poisoning
+# CVE-2026-147680: LiteLLM Persistent Deployment Poisoning
 
 Today we're going to dive into a 0-day vulnerability affecting LiteLLM Proxy (verified up to version 1.97.0), which allows Persistent Deployment Poisoning, Admin Key Exfiltration, and Remote Code Execution (RCE).
 
